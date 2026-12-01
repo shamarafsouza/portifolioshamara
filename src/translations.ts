@@ -28,15 +28,15 @@ export const projectMeta = [
     tags: ['React', 'TypeScript', 'Supabase', 'UX/UI'],
     live: 'https://avelune-xi.vercel.app/',
     demo: '/avelune-projeto.mp4'
+  },
+  {
+    code: '05',
+    name: 'Royal Imports',
+    tags: ['React', 'TypeScript', 'Supabase', 'PostgreSQL'],
+    live: 'https://royal-imports-delta.vercel.app/vitrine',
+    demo: '/vitrine-royal.mp4'
   }
 ]
-{
-  code: '05',
-  name: 'Royal Imports',
-  tags: ['React', 'TypeScript', 'Supabase', 'PostgreSQL'],
-  live: 'https://royal-imports-delta.vercel.app/vitrine',
-  demo: '/vitrine-royal.mp4'
-}
 
 export const translations = {
   pt: {
@@ -100,7 +100,7 @@ export const translations = {
     projectsSection: {
       label: 'SELEÇÃO DE PROJETOS',
 
-      count: '04 REGISTROS ATIVOS',
+      count: '05 REGISTROS ATIVOS',
 
       title1: 'PROJETOS',
 
@@ -134,7 +134,7 @@ export const translations = {
         type: 'Plataforma literária',
 
         text: 'Avelune é uma plataforma literária em desenvolvimento, criada para a comunidade de bookstans. O projeto reúne biblioteca pessoal, acompanhamento de leituras, comunidade, grupos e publicação de fanfics, com recursos pensados para personalizar a experiência dos leitores.'
-      }
+      },
 
       {
         type: 'Sistema de gestão comercial e vitrine digital',
@@ -373,7 +373,7 @@ export const translations = {
     projectsSection: {
       label: 'SELECTED PROJECTS',
 
-      count: '04 ACTIVE RECORDS',
+      count: '05 ACTIVE RECORDS',
 
       title1: 'SELECTED',
 
