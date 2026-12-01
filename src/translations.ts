@@ -135,6 +135,11 @@ export const translations = {
 
         text: 'Avelune é uma plataforma literária em desenvolvimento, criada para a comunidade de bookstans. O projeto reúne biblioteca pessoal, acompanhamento de leituras, comunidade, grupos e publicação de fanfics, com recursos pensados para personalizar a experiência dos leitores.'
       }
+
+      {
+        type: 'Sistema de gestão comercial e vitrine digital',
+        text: 'Royal Imports é uma plataforma desenvolvida para uma loja de perfumes importados. O sistema integra o gerenciamento de produtos, estoque, vendas, clientes e controle financeiro, além de disponibilizar uma vitrine digital pública para consulta de perfumes disponíveis e contato direto pelo WhatsApp. Desenvolvido com React, TypeScript e Supabase.'
+      }
     ],
 
     about: {
@@ -404,10 +409,11 @@ export const translations = {
         text: 'Avelune is a literary platform currently in development, created for the bookstan community. The project brings together a personal library, reading progress, community features, groups and fanfiction publishing, with features designed to personalize the reading experience.'
       }
       
-        {
-          type: 'Sistema de gestão comercial e vitrine digital',
-          text: 'Royal Imports é uma plataforma desenvolvida para uma loja de perfumes importados. O sistema integra o gerenciamento de produtos, estoque, vendas, clientes e controle financeiro, além de disponibilizar uma vitrine digital pública para consulta de perfumes disponíveis e contato direto pelo WhatsApp. Desenvolvido com React, TypeScript e Supabase.'
-        }
+
+      {
+        type: 'Business Management System and Digital Storefront',
+        text: 'Royal Imports is a platform developed for an imported perfume store. The system integrates product, inventory, sales, customer and financial management, while providing a public digital storefront where customers can browse available perfumes and contact the store directly through WhatsApp. Built with React, TypeScript and Supabase.'
+      }
     ],
 
     about: {
