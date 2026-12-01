@@ -407,8 +407,7 @@ export const translations = {
         type: 'Literary Platform',
 
         text: 'Avelune is a literary platform currently in development, created for the bookstan community. The project brings together a personal library, reading progress, community features, groups and fanfiction publishing, with features designed to personalize the reading experience.'
-      }
-      
+      },
 
       {
         type: 'Business Management System and Digital Storefront',
