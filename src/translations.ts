@@ -403,6 +403,11 @@ export const translations = {
 
         text: 'Avelune is a literary platform currently in development, created for the bookstan community. The project brings together a personal library, reading progress, community features, groups and fanfiction publishing, with features designed to personalize the reading experience.'
       }
+      
+        {
+          type: 'Sistema de gestão comercial e vitrine digital',
+          text: 'Royal Imports é uma plataforma desenvolvida para uma loja de perfumes importados. O sistema integra o gerenciamento de produtos, estoque, vendas, clientes e controle financeiro, além de disponibilizar uma vitrine digital pública para consulta de perfumes disponíveis e contato direto pelo WhatsApp. Desenvolvido com React, TypeScript e Supabase.'
+        }
     ],
 
     about: {
