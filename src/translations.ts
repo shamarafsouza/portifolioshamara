@@ -30,6 +30,13 @@ export const projectMeta = [
     demo: '/avelune-projeto.mp4'
   }
 ]
+{
+  code: '05',
+  name: 'Royal Imports',
+  tags: ['React', 'TypeScript', 'Supabase', 'PostgreSQL'],
+  live: 'https://royal-imports-delta.vercel.app/vitrine',
+  demo: '/vitrine-royal.mp4'
+}
 
 export const translations = {
   pt: {
