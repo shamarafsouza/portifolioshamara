@@ -456,7 +456,11 @@ export const translations = {
         text: 'Development of systems for different needs, including parking credentials, Nail Designer scheduling and university cafeteria solutions.'
       },
       
-
+        coordinator: {
+          label: 'MAY 2023 — MAY 2024',
+          title: 'Executive Coordinator — Baixo Guandu City Hall',
+          text: 'Technical work to improve internal processes: IT support and networking, Excel automation, a parking credential system, data analysis and process digitization. Credited by UNESC as my internship.'
+        },
       professional: {
         label: 'PROFESSIONAL EXPERIENCE',
         title: 'Head of Traffic Engineering Department',
