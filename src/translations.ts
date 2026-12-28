@@ -177,6 +177,12 @@ export const translations = {
         text: 'Desenvolvimento de sistemas para diferentes necessidades, incluindo credenciais de estacionamento, agendamento para Nail Designer e soluções para cantinas universitárias.'
       },
 
+            coordinator: {
+                label: 'MAI/2023 — MAI/2024',
+                title: 'Coordenadora Executiva — Prefeitura de Baixo Guandu',
+                text: 'Atividades técnicas para otimizar processos internos: suporte e redes, automações em Excel, sistema de credenciais de estacionamento, análise de dados e digitalização de processos. Período aproveitado pela UNESC como estágio.'
+            },          
+      
       professional: {
         label: 'EXPERIÊNCIA PROFISSIONAL',
         title: 'Chefe de Departamento de Engenharia de Trânsito',
@@ -449,6 +455,7 @@ export const translations = {
         title: 'From real problem to technological solution',
         text: 'Development of systems for different needs, including parking credentials, Nail Designer scheduling and university cafeteria solutions.'
       },
+      
 
       professional: {
         label: 'PROFESSIONAL EXPERIENCE',
