@@ -342,33 +342,34 @@ export default function App() {
                     {t.projects[i].text}
                   </p>
 
-              {project.demo && (
-                <div className="project-video-frame">
-                {project.demo.endsWith('.mp4') ? (
-                    <video
-                      src={project.demo}
-                      className="project-demo"
-                      autoPlay
-                      loop
-                      muted
-                      playsInline
-                    />
-                  ) : (
+                  {project.demo && (
+                    <div className="project-video-frame">
+                      {project.demo.endsWith('.mp4') ? (
+                        <video
+                          src={project.demo}
+                          className="project-demo"
+                          autoPlay
+                          loop
+                          muted
+                          playsInline
+                        />
+                      ) : (
                         <img
-                        src={project.demo}
-                        alt={`Demonstração do projeto ${project.name}`}
-                        className="project-demo"
+                          src={project.demo}
+                          alt={`Demonstração do projeto ${project.name}`}
+                          className="project-demo"
                         />
                       )}
 
-                    <img
-                      src="/molduravideos.png"
-                      alt=""
-                      className="project-frame-overlay"
-                      aria-hidden="true"
-                    />
-                </div>
-              )}      
+                      <img
+                        src="/molduravideos.png"
+                        alt=""
+                        className="project-frame-overlay"
+                        aria-hidden="true"
+                      />
+                    </div>
+                  )}
+
                   <div className="tags">
                     {project.tags.map(tag => (
                       <span key={tag}>
@@ -508,6 +509,24 @@ export default function App() {
 
               <div>
                 <p className="timeline-label">
+                  {t.trajectory.coordinator.label}
+                </p>
+
+                <h3>
+                  {t.trajectory.coordinator.title}
+                </h3>
+
+                <p>
+                  {t.trajectory.coordinator.text}
+                </p>
+              </div>
+            </article>
+
+            <article className="timeline-item">
+              <span className="timeline-dot" />
+
+              <div>
+                <p className="timeline-label">
                   {t.trajectory.professional.label}
                 </p>
 
@@ -549,28 +568,30 @@ export default function App() {
 
           </div>
         </section>
-            <section className="experience reveal">
-              <div className="section-label">
-                <p className="eyebrow">{t.experience.eyebrow}</p>
-              </div>
 
-                <h2>
-                {t.experience.title1}
-                  <br />
-                    <em>{t.experience.titleEm}</em>
-                </h2>
+        <section className="experience reveal">
+          <div className="section-label">
+            <p className="eyebrow">{t.experience.eyebrow}</p>
+          </div>
 
-                <div className="experience-grid">
-                  {t.experience.items.map((item, i) => (
-                  <div className="experience-card" key={item.title}>
-                  <span className="experience-icon">{item.icon}</span>
-                  <h3>{item.title}</h3>
-                  <p>{item.text}</p>
-                    <span className="experience-number">{String(i + 1).padStart(2, '0')}</span>
-                  </div>
-              ))}
+          <h2>
+            {t.experience.title1}
+            <br />
+            <em>{t.experience.titleEm}</em>
+          </h2>
+
+          <div className="experience-grid">
+            {t.experience.items.map((item, i) => (
+              <div className="experience-card" key={item.title}>
+                <span className="experience-icon">{item.icon}</span>
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+                <span className="experience-number">{String(i + 1).padStart(2, '0')}</span>
               </div>
-            </section>
+            ))}
+          </div>
+        </section>
+
         <section
           id="contato"
           className="contact"
